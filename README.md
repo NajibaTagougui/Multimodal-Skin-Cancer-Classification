@@ -1,11 +1,6 @@
 # Supplementary code and results
 
-**Paper:** When Missing Data Means Benign: Detecting and Removing a Hidden Shortcut in Multimodal Skin Cancer Classification
-**Authors:** Najiba Tagougui, Monji Kherallah (submitted to *Artificial Intelligence in Medicine*)
-
-This archive holds the code that produced every experiment in the paper and the raw per-run records behind
-every reported number. No image data are included: both datasets are public and are downloaded by the prep scripts.
-
+Najiba Tagougui 
 ## Contents
 
 ```
